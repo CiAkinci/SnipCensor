@@ -46,7 +46,7 @@ The app is written to `target/release/bundle` in the repository folder. Open it 
 | | macOS (Apple silicon) | Windows | Linux |
 | --- | --- | --- | --- |
 | Status | **Used and tested** (macOS 27.2) | Builds and passes the automated tests, app not run yet | Builds and passes the automated tests, app not run yet |
-| Paste, drop, review, draw masks, copy | Yes | Untested | Untested |
+| Paste, review, draw masks, copy | Yes | Untested | Untested |
 | Private capture | Yes, [not yet from an installed app](docs/platforms.md) | Not implemented | Not implemented |
 | Watch a screenshot folder | Yes, opt-in | Untested | Untested |
 | Watch clipboard images | Yes, opt-in | Untested | Not available |
@@ -55,7 +55,7 @@ Running it on Windows or Linux and telling us what happened is the most useful c
 
 ## Use it
 
-**Private capture** is the safest way. Press <kbd>⌘</kbd><kbd>⇧</kbd><kbd>9</kbd> and select an area. The screenshot opens in SnipCensor and never touches your clipboard or screenshot folder. macOS asks for the screen recording permission the first time.
+**Private capture** is the safest way. Press <kbd>⌘</kbd><kbd>⇧</kbd><kbd>9</kbd> and select an area. The screenshot opens in SnipCensor instead of going to your clipboard or screenshot folder. Do not hold Control while selecting: macOS then puts the uncovered image on the clipboard. macOS asks for the screen recording permission the first time.
 
 **Bring your own screenshot.** Drop, paste or open a PNG or JPEG. The original file is never changed.
 

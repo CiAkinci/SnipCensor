@@ -32,7 +32,7 @@ Uygulama, depo klasöründeki `target/release/bundle` altına yazılır. Şu an 
 
 ## Kullanım
 
-- **Özel yakalama:** <kbd>⌘</kbd><kbd>⇧</kbd><kbd>9</kbd> tuşlarına basıp alanı seçin. Görüntü panonuza ya da ekran görüntüsü klasörünüze hiç uğramaz.
+- **Özel yakalama:** <kbd>⌘</kbd><kbd>⇧</kbd><kbd>9</kbd> tuşlarına basıp alanı seçin. Görüntü panoya ya da ekran görüntüsü klasörüne gitmeden SnipCensor'da açılır. Seçim yaparken Control tuşunu basılı tutmayın: macOS o zaman maskesiz görüntüyü panoya koyar.
 - **Hazır görsel:** PNG ya da JPEG dosyasını sürükleyin, yapıştırın ya da açın. Özgün dosya değiştirilmez.
 - **İzleme:** Siz açana kadar kapalıdır. Seçtiğiniz klasöre yeni görüntü düştüğünde ya da bir görsel kopyaladığınızda haber verir.
 

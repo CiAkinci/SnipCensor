@@ -7,7 +7,7 @@ Sharing a secret or personal detail by accident because it was somewhere in a sc
 ## What it does not protect against
 
 - Malware or another person with access to your account. They can read your screen anyway.
-- Copies that already exist: a screenshot in your folder, a clipboard manager's history, a cloud backup. Private capture avoids creating these copies in the first place.
+- Copies that already exist: a screenshot in your folder, a clipboard manager's history, a cloud backup. Private capture avoids creating these copies in the first place, unless you hold Control while selecting. macOS then puts the uncovered image on the clipboard and SnipCensor receives nothing.
 - Secrets that the rules do not know or the OCR cannot read. See [detectors](detectors.md) and [accuracy](accuracy.md).
 - Context. A covered name can still be guessed from the rest of the picture. The size of a mask gives a hint about the length of the value.
 

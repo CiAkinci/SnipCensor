@@ -20,7 +20,7 @@ Version 0.1.0, Apple M1 with 16 GB, while other programs were running.
 
 The one miss is an email address in `solarized-yaml`: thin Courier text in grey on cream, where all three passes lose the `@`.
 
-The held-out result needs context. The first version of that set scored 25 of 27 with one extra box. The images behind those mistakes moved to the development set, the rules were improved, and new images took their place. The same rule applies to every later change, so a perfect held-out score mostly says that the set should grow.
+The held-out result needs context. The first version of that set scored 25 of 27 with one extra box. The images behind those mistakes moved to the development set, the rules were improved, and new images took their place. `wifi-note` and `wrapped-light` moved later, because they led to fixes in the second scan. The same rule applies to every later change, so a perfect held-out score mostly says that the set should grow.
 
 All 29 images were also redacted with the CLI. Neither the built-in second scan nor a separate `snipcensor scan --fail-on-match` on the results found anything. That does not contradict the miss above: the second scan cannot see what the rules cannot see.
 

@@ -6,7 +6,8 @@
 | --- | --- | --- | --- | --- |
 | Core, OCR, CLI | Tested | Not tried | CI | CI |
 | Desktop app | Tested | Not tried | CI, never opened | CI, never opened |
-| Paste, drop, review, draw and resize masks, copy | Tested | | | |
+| Paste, review, draw and resize masks, copy | Tested | | | |
+| Drag and drop | The drop handler works with a simulated drop. A real drag from Finder is not tested | | | |
 | Open and save dialogs | Written, not tested by hand | | | |
 | Private capture | Works when the app is started from a terminal. The shortcut and the permission prompt of an installed app are not tested | | Not implemented | Not implemented |
 | Folder watching | Tested | | | |
