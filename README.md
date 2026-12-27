@@ -45,8 +45,8 @@ The app is written to `target/release/bundle` in the repository folder. Open it 
 
 | | macOS (Apple silicon) | Windows | Linux |
 | --- | --- | --- | --- |
-| Status | **Used and tested** (macOS 27.2) | Compiles in part, not run yet | Compiles in part, not run yet |
-| Review, draw and resize masks, copy | Yes | Untested | Untested |
+| Status | **Used and tested** (macOS 27.2) | Builds and passes the automated tests, app not run yet | Builds and passes the automated tests, app not run yet |
+| Paste, drop, review, draw masks, copy | Yes | Untested | Untested |
 | Private capture | Yes, [not yet from an installed app](docs/platforms.md) | Not implemented | Not implemented |
 | Watch a screenshot folder | Yes, opt-in | Untested | Untested |
 | Watch clipboard images | Yes, opt-in | Untested | Not available |

@@ -1,12 +1,12 @@
 # Platform status
 
-"Tested" means the workflow was carried out in the built app, partly by scripts that click and drag in its window. "Type-checked" means the code compiles for that system and nothing more.
+"Tested" means the workflow was carried out in the built app, partly by scripts that click and drag in its window. "CI" means the code compiles there and the automated tests pass on a GitHub runner, without anyone opening the app.
 
 | | macOS 27.2, Apple M1 | macOS, Intel | Windows x64 | Linux x64 |
 | --- | --- | --- | --- | --- |
-| Core, OCR, CLI | Tested | Not tried | Type-checked | Type-checked |
-| Desktop app | Tested | Not tried | Not built | Not built |
-| Review, draw and resize masks, copy | Tested | | | |
+| Core, OCR, CLI | Tested | Not tried | CI | CI |
+| Desktop app | Tested | Not tried | CI, never opened | CI, never opened |
+| Paste, drop, review, draw and resize masks, copy | Tested | | | |
 | Open and save dialogs | Written, not tested by hand | | | |
 | Private capture | Works when the app is started from a terminal. The shortcut and the permission prompt of an installed app are not tested | | Not implemented | Not implemented |
 | Folder watching | Tested | | | |
@@ -14,7 +14,7 @@
 | Tray menu, start at login | Written, not tested by hand | | | |
 | Signed installer | No | No | No | No |
 
-The CI workflow builds and tests on macOS, Windows and Linux. It has not run yet, so do not read the table as a promise about it.
+The CI workflow runs the lints, the unit tests and the held-out accuracy set on macOS (Apple silicon), Windows and Ubuntu 24.04. It does not open a window, take a screenshot or build installers. An empty cell means nobody has tried it.
 
 ## macOS
 

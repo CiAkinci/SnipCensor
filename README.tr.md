@@ -28,7 +28,7 @@ npm ci
 npx tauri build
 ```
 
-Uygulama, depo klasöründeki `target/release/bundle` altına yazılır. Şu an yalnızca Apple silicon macOS üzerinde denendi. Windows ve Linux henüz çalıştırılmadı.
+Uygulama, depo klasöründeki `target/release/bundle` altına yazılır. Şu an yalnızca Apple silicon macOS üzerinde denendi. Windows ve Linux'ta derleniyor ve otomatik testlerden geçiyor, ama uygulama orada henüz açılıp denenmedi.
 
 ## Kullanım
 
