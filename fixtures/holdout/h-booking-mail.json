@@ -1,0 +1,38 @@
+{
+ "negative": false,
+ "items": [
+  {
+   "category": "email",
+   "rects": [
+    {
+     "x": 194,
+     "y": 291,
+     "w": 424,
+     "h": 37
+    }
+   ]
+  },
+  {
+   "category": "phone",
+   "rects": [
+    {
+     "x": 172,
+     "y": 349,
+     "w": 239,
+     "h": 37
+    }
+   ]
+  },
+  {
+   "category": "password",
+   "rects": [
+    {
+     "x": 454,
+     "y": 407,
+     "w": 255,
+     "h": 37
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "negative": false,
+ "items": [
+  {
+   "category": "email",
+   "rects": [
+    {
+     "x": 95,
+     "y": 53,
+     "w": 103,
+     "h": 12
+    }
+   ]
+  },
+  {
+   "category": "ip_address",
+   "rects": [
+    {
+     "x": 237,
+     "y": 53,
+     "w": 42,
+     "h": 12
+    }
+   ]
+  },
+  {
+   "category": "api_key",
+   "rects": [
+    {
+     "x": 87,
+     "y": 69,
+     "w": 235,
+     "h": 12
+    }
+   ]
+  },
+  {
+   "category": "email",
+   "rects": [
+    {
+     "x": 133,
+     "y": 85,
+     "w": 115,
+     "h": 12
+    }
+   ]
+  }
+ ]
+}

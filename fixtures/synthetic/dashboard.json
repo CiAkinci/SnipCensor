@@ -1,0 +1,93 @@
+{
+ "negative": false,
+ "items": [
+  {
+   "category": "api_key",
+   "rects": [
+    {
+     "x": 706,
+     "y": 224,
+     "w": 674,
+     "h": 33
+    }
+   ]
+  },
+  {
+   "category": "api_key",
+   "rects": [
+    {
+     "x": 706,
+     "y": 316,
+     "w": 337,
+     "h": 33
+    }
+   ]
+  },
+  {
+   "category": "api_key",
+   "rects": [
+    {
+     "x": 706,
+     "y": 408,
+     "w": 539,
+     "h": 33
+    }
+   ]
+  },
+  {
+   "category": "ip_address",
+   "rects": [
+    {
+     "x": 548,
+     "y": 614,
+     "w": 179,
+     "h": 31
+    }
+   ]
+  },
+  {
+   "category": "password",
+   "rects": [
+    {
+     "x": 613,
+     "y": 722,
+     "w": 260,
+     "h": 31
+    }
+   ]
+  },
+  {
+   "category": "email",
+   "rects": [
+    {
+     "x": 1234,
+     "y": 615,
+     "w": 335,
+     "h": 32
+    }
+   ]
+  },
+  {
+   "category": "email",
+   "rects": [
+    {
+     "x": 1234,
+     "y": 671,
+     "w": 333,
+     "h": 32
+    }
+   ]
+  },
+  {
+   "category": "phone",
+   "rects": [
+    {
+     "x": 1234,
+     "y": 727,
+     "w": 214,
+     "h": 32
+    }
+   ]
+  }
+ ]
+}

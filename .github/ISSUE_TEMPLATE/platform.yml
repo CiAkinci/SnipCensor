@@ -1,0 +1,14 @@
+name: Platform report
+description: You tried SnipCensor on Windows, Linux or an Intel Mac
+labels: [platform]
+body:
+  - type: input
+    id: system
+    attributes: { label: System, placeholder: "Ubuntu 24.04, GNOME, Wayland" }
+    validations: { required: true }
+  - type: textarea
+    id: works
+    attributes: { label: What worked, placeholder: "Build, open, paste, copy, save, folder watching, tray" }
+  - type: textarea
+    id: broken
+    attributes: { label: What did not work }

@@ -1,0 +1,49 @@
+{
+ "negative": false,
+ "items": [
+  {
+   "category": "iban",
+   "rects": [
+    {
+     "x": 197,
+     "y": 368,
+     "w": 438,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "category": "iban",
+   "rects": [
+    {
+     "x": 196,
+     "y": 533,
+     "w": 490,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "category": "email",
+   "rects": [
+    {
+     "x": 270,
+     "y": 608,
+     "w": 329,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "category": "phone",
+   "rects": [
+    {
+     "x": 642,
+     "y": 608,
+     "w": 205,
+     "h": 35
+    }
+   ]
+  }
+ ]
+}

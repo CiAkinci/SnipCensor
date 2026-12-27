@@ -1,0 +1,49 @@
+{
+ "negative": false,
+ "items": [
+  {
+   "category": "email",
+   "rects": [
+    {
+     "x": 266,
+     "y": 288,
+     "w": 482,
+     "h": 39
+    }
+   ]
+  },
+  {
+   "category": "phone",
+   "rects": [
+    {
+     "x": 189,
+     "y": 368,
+     "w": 293,
+     "h": 39
+    }
+   ]
+  },
+  {
+   "category": "phone",
+   "rects": [
+    {
+     "x": 343,
+     "y": 448,
+     "w": 258,
+     "h": 39
+    }
+   ]
+  },
+  {
+   "category": "api_key",
+   "rects": [
+    {
+     "x": 302,
+     "y": 528,
+     "w": 787,
+     "h": 39
+    }
+   ]
+  }
+ ]
+}

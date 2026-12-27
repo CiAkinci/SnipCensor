@@ -1,0 +1,34 @@
+[package]
+name = "snipcensor-desktop"
+description = "SnipCensor desktop app"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "snipcensor-desktop"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2.8", features = [] }
+
+[dependencies]
+snipcensor-core.workspace = true
+snipcensor-ocr.workspace = true
+snipcensor-platform.workspace = true
+image.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tauri = { version = "2.13", features = ["tray-icon", "image-png"] }
+tauri-plugin-autostart = "2.7"
+tauri-plugin-dialog = "2.9"
+tauri-plugin-global-shortcut = "2.4"
+tauri-plugin-notification = "2.8"
+tauri-plugin-single-instance = "2.5"
+
+[features]
+# Scripted UI walkthrough used to record the README media. Never in releases.
+demo = []

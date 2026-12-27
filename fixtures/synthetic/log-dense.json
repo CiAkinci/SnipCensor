@@ -1,0 +1,60 @@
+{
+ "negative": false,
+ "items": [
+  {
+   "category": "ip_address",
+   "rects": [
+    {
+     "x": 335,
+     "y": 28,
+     "w": 94,
+     "h": 15
+    }
+   ]
+  },
+  {
+   "category": "email",
+   "rects": [
+    {
+     "x": 374,
+     "y": 49,
+     "w": 141,
+     "h": 15
+    }
+   ]
+  },
+  {
+   "category": "api_key",
+   "rects": [
+    {
+     "x": 320,
+     "y": 70,
+     "w": 446,
+     "h": 15
+    }
+   ]
+  },
+  {
+   "category": "ip_address",
+   "rects": [
+    {
+     "x": 280,
+     "y": 90,
+     "w": 125,
+     "h": 15
+    }
+   ]
+  },
+  {
+   "category": "password",
+   "rects": [
+    {
+     "x": 335,
+     "y": 132,
+     "w": 110,
+     "h": 15
+    }
+   ]
+  }
+ ]
+}

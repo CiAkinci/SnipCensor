@@ -1,0 +1,38 @@
+{
+ "negative": false,
+ "items": [
+  {
+   "category": "card",
+   "rects": [
+    {
+     "x": 285,
+     "y": 226,
+     "w": 317,
+     "h": 38
+    }
+   ]
+  },
+  {
+   "category": "iban",
+   "rects": [
+    {
+     "x": 368,
+     "y": 315,
+     "w": 478,
+     "h": 38
+    }
+   ]
+  },
+  {
+   "category": "email",
+   "rects": [
+    {
+     "x": 185,
+     "y": 491,
+     "w": 394,
+     "h": 38
+    }
+   ]
+  }
+ ]
+}

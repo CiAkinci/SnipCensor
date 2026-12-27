@@ -1,0 +1,60 @@
+{
+ "negative": false,
+ "items": [
+  {
+   "category": "api_key",
+   "rects": [
+    {
+     "x": 362,
+     "y": 58,
+     "w": 655,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "category": "api_key",
+   "rects": [
+    {
+     "x": 514,
+     "y": 106,
+     "w": 336,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "category": "ip_address",
+   "rects": [
+    {
+     "x": 278,
+     "y": 153,
+     "w": 218,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "category": "ip_address",
+   "rects": [
+    {
+     "x": 766,
+     "y": 201,
+     "w": 185,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "category": "user_path",
+   "rects": [
+    {
+     "x": 245,
+     "y": 248,
+     "w": 202,
+     "h": 35
+    }
+   ]
+  }
+ ]
+}

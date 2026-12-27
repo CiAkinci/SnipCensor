@@ -1,0 +1,24 @@
+[package]
+name = "snipcensor-cli"
+description = "Redact secrets and personal data in screenshots from the command line, fully offline"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "snipcensor"
+path = "src/main.rs"
+
+[dependencies]
+snipcensor-core.workspace = true
+snipcensor-ocr.workspace = true
+clap = { version = "4.6", features = ["derive"] }
+serde.workspace = true
+serde_json.workspace = true
+tempfile = "3"
+
+[dev-dependencies]
+image.workspace = true

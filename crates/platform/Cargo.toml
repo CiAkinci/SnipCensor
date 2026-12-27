@@ -1,0 +1,24 @@
+[package]
+name = "snipcensor-platform"
+description = "Capture, clipboard and folder-watching adapters for SnipCensor"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[dependencies]
+snipcensor-core.workspace = true
+image.workspace = true
+thiserror.workspace = true
+serde.workspace = true
+arboard = { version = "3.7", default-features = false, features = ["image-data", "wayland-data-control"] }
+notify = "9"
+tempfile = "3"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2-app-kit = { version = "0.3", default-features = false, features = ["std", "NSPasteboard"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_System_DataExchange"] }

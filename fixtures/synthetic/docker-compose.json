@@ -1,0 +1,49 @@
+{
+ "negative": false,
+ "items": [
+  {
+   "category": "api_key",
+   "rects": [
+    {
+     "x": 366,
+     "y": 264,
+     "w": 720,
+     "h": 34
+    }
+   ]
+  },
+  {
+   "category": "password",
+   "rects": [
+    {
+     "x": 510,
+     "y": 315,
+     "w": 324,
+     "h": 34
+    }
+   ]
+  },
+  {
+   "category": "hostname",
+   "rects": [
+    {
+     "x": 852,
+     "y": 315,
+     "w": 486,
+     "h": 34
+    }
+   ]
+  },
+  {
+   "category": "email",
+   "rects": [
+    {
+     "x": 420,
+     "y": 366,
+     "w": 414,
+     "h": 34
+    }
+   ]
+  }
+ ]
+}

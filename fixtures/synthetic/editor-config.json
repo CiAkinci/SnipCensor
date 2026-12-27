@@ -1,0 +1,82 @@
+{
+ "negative": false,
+ "items": [
+  {
+   "category": "api_key",
+   "rects": [
+    {
+     "x": 271,
+     "y": 275,
+     "w": 674,
+     "h": 33
+    }
+   ]
+  },
+  {
+   "category": "password",
+   "rects": [
+    {
+     "x": 490,
+     "y": 324,
+     "w": 320,
+     "h": 33
+    }
+   ]
+  },
+  {
+   "category": "hostname",
+   "rects": [
+    {
+     "x": 827,
+     "y": 324,
+     "w": 388,
+     "h": 33
+    }
+   ]
+  },
+  {
+   "category": "password",
+   "rects": [
+    {
+     "x": 389,
+     "y": 373,
+     "w": 270,
+     "h": 33
+    }
+   ]
+  },
+  {
+   "category": "ip_address",
+   "rects": [
+    {
+     "x": 372,
+     "y": 422,
+     "w": 202,
+     "h": 33
+    }
+   ]
+  },
+  {
+   "category": "ip_address",
+   "rects": [
+    {
+     "x": 642,
+     "y": 422,
+     "w": 202,
+     "h": 33
+    }
+   ]
+  },
+  {
+   "category": "user_path",
+   "rects": [
+    {
+     "x": 440,
+     "y": 471,
+     "w": 135,
+     "h": 33
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "negative": false,
+ "items": [
+  {
+   "category": "api_key",
+   "rects": [
+    {
+     "x": 623,
+     "y": 200,
+     "w": 685,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "category": "email",
+   "rects": [
+    {
+     "x": 619,
+     "y": 330,
+     "w": 321,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "category": "password",
+   "rects": [
+    {
+     "x": 387,
+     "y": 460,
+     "w": 208,
+     "h": 35
+    }
+   ]
+  }
+ ]
+}

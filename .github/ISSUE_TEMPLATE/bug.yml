@@ -1,0 +1,22 @@
+name: Something is wrong
+description: A missed value, a wrong box, a crash or anything else
+body:
+  - type: markdown
+    attributes:
+      value: "**Do not attach a real screenshot.** Rebuild it with made-up data first. If covered data can be recovered, use the Security tab instead."
+  - type: textarea
+    id: what
+    attributes: { label: What happened, and what did you expect? }
+    validations: { required: true }
+  - type: textarea
+    id: repro
+    attributes: { label: Steps or a synthetic image, description: "For a missed value: what kind it is, plus font, size and colours." }
+  - type: input
+    id: system
+    attributes: { label: System and version, placeholder: "macOS 27.2 Apple silicon, SnipCensor 0.1.0 or commit" }
+    validations: { required: true }
+  - type: checkboxes
+    id: synthetic
+    attributes:
+      label: Data
+      options: [{ label: Everything I attached is made up, required: true }]

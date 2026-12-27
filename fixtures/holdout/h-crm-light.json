@@ -1,0 +1,71 @@
+{
+ "negative": false,
+ "items": [
+  {
+   "category": "email",
+   "rects": [
+    {
+     "x": 168,
+     "y": 87,
+     "w": 168,
+     "h": 17
+    }
+   ]
+  },
+  {
+   "category": "phone",
+   "rects": [
+    {
+     "x": 345,
+     "y": 87,
+     "w": 109,
+     "h": 17
+    }
+   ]
+  },
+  {
+   "category": "email",
+   "rects": [
+    {
+     "x": 162,
+     "y": 109,
+     "w": 99,
+     "h": 17
+    }
+   ]
+  },
+  {
+   "category": "phone",
+   "rects": [
+    {
+     "x": 270,
+     "y": 109,
+     "w": 115,
+     "h": 17
+    }
+   ]
+  },
+  {
+   "category": "card",
+   "rects": [
+    {
+     "x": 184,
+     "y": 132,
+     "w": 123,
+     "h": 17
+    }
+   ]
+  },
+  {
+   "category": "iban",
+   "rects": [
+    {
+     "x": 352,
+     "y": 132,
+     "w": 236,
+     "h": 17
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+[package]
+name = "snipcensor-ocr"
+description = "Offline OCR engine for SnipCensor"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[dependencies]
+snipcensor-core.workspace = true
+image.workspace = true
+ocrs = "0.14"
+rten = { version = "0.28", default-features = false, features = ["onnx_format"] }
+rten-imageproc = "0.28"
+
+[dev-dependencies]
+serde.workspace = true
+serde_json.workspace = true

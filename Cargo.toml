@@ -1,0 +1,37 @@
+[workspace]
+resolver = "2"
+members = ["crates/core", "crates/ocr", "crates/platform", "crates/cli", "apps/desktop/src-tauri"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.95"
+license = "MIT"
+authors = ["Cihan AKINCI"]
+repository = "https://github.com/CiAkinci/SnipCensor"
+
+[workspace.dependencies]
+snipcensor-core = { path = "crates/core" }
+snipcensor-ocr = { path = "crates/ocr" }
+snipcensor-platform = { path = "crates/platform" }
+image = { version = "0.25.10", default-features = false, features = ["png", "jpeg"] }
+regex = "1.13"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+
+[profile.release]
+debug = 0
+strip = true
+
+# OCR inference is unusably slow without optimisation, so dependencies are
+# always optimised, even in debug and test builds.
+[profile.dev.package."*"]
+opt-level = 3
+
+# Quick builds of the real app for demos and end-to-end checks.
+[profile.fast]
+inherits = "release"
+incremental = true
+codegen-units = 64
+strip = false

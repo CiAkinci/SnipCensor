@@ -1,0 +1,19 @@
+[package]
+name = "snipcensor-core"
+description = "Platform-independent redaction engine for SnipCensor"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[dependencies]
+image.workspace = true
+phonenumber = "0.3.10"
+regex.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

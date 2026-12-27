@@ -1,0 +1,49 @@
+{
+ "negative": false,
+ "items": [
+  {
+   "category": "phone",
+   "rects": [
+    {
+     "x": 170,
+     "y": 231,
+     "w": 272,
+     "h": 40
+    }
+   ]
+  },
+  {
+   "category": "phone",
+   "rects": [
+    {
+     "x": 223,
+     "y": 289,
+     "w": 263,
+     "h": 40
+    }
+   ]
+  },
+  {
+   "category": "email",
+   "rects": [
+    {
+     "x": 60,
+     "y": 347,
+     "w": 429,
+     "h": 40
+    }
+   ]
+  },
+  {
+   "category": "ip_address",
+   "rects": [
+    {
+     "x": 203,
+     "y": 405,
+     "w": 198,
+     "h": 40
+    }
+   ]
+  }
+ ]
+}
